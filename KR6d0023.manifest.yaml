@@ -1,0 +1,200 @@
+canonical_identifier: bkk:krp/KR6d0023/v1
+canonical_location: https://kanripo.org/bkk/KR6d0023/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 法華玄論
+  identifiers:
+    alt_id:
+    - T34n1720
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T34/T34n1720.xml
+    old_id: T34n1720
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0023_000.yaml, hash: 'sha256:11d8edc749bedf9c5ff72f9c603044fb1ed77379c9e16af0ec53286c33a6bc18'}
+  - {seq: 1, filename: KR6d0023_001.yaml, hash: 'sha256:ccba9ae84f54324a4312fd4c08b2fbc17c62123b54088e97b1a4a5bff1f8756d'}
+  - {seq: 2, filename: KR6d0023_002.yaml, hash: 'sha256:4521c83989e9c2c5bf234bd0d93e33088206cf95cbd3968381f92f175307a864'}
+  - {seq: 3, filename: KR6d0023_003.yaml, hash: 'sha256:2e9e5fa4a205ec204a45291db48c763b2df86ea3ba0b8804673c8d959bb7bc1a'}
+  - {seq: 4, filename: KR6d0023_004.yaml, hash: 'sha256:ace5de1019445d64de3d618af9610647cb896c071565dbeaaed6a0caca62bef8'}
+  - {seq: 5, filename: KR6d0023_005.yaml, hash: 'sha256:99ef6157fea919ade9ca0ec02060ae858513a5f81fcb3440817b905b5318a0ad'}
+  - {seq: 6, filename: KR6d0023_006.yaml, hash: 'sha256:bd48c8cbc2fcbe1078ebd22eca52436f2c6d3bb6cdb512f3233e067b2920a1ca'}
+  - {seq: 7, filename: KR6d0023_007.yaml, hash: 'sha256:afa615443499f07601f963e56a3e9520658af56f19d9e993886a857d5bc85489'}
+  - {seq: 8, filename: KR6d0023_008.yaml, hash: 'sha256:10a6faaa66f92e257fe3fa7ce42c37559d69f7c7a619822f1dbba88fd4734fbb'}
+  - {seq: 9, filename: KR6d0023_009.yaml, hash: 'sha256:14db1f69f7b36b9c9fa64944ac98a853fe9dc0a5d95ae4e59adb41cbadb2e3b9'}
+  - {seq: 10, filename: KR6d0023_010.yaml, hash: 'sha256:51359d576c3fa681b04fda0bafe47ac6c37c54215a1af5351577b59a40276891'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6d0023_001.markers.yaml, hash: 'sha256:72052f467fd672be868fdffaf55a7fd41da8749472b2f89fa2fed50530448304'}
+  - {seq: 2, role: markers, filename: assets/KR6d0023_002.markers.yaml, hash: 'sha256:67a5ec98fad5a565c4d7cc2a6f0405363e5377ed1ca318b8ac788fb9d52bc0de'}
+  - {seq: 3, role: markers, filename: assets/KR6d0023_003.markers.yaml, hash: 'sha256:05b5e7d13bda7e37c1cd9e961a0ecdff65718a7d9a6afb3f769eadd9908c0ad7'}
+  - {seq: 4, role: markers, filename: assets/KR6d0023_004.markers.yaml, hash: 'sha256:0e68fc9eca1c8a7cd0c495d1dfb34448ad4564a9e22e1b9c13ddf28ed686c418'}
+  - {seq: 5, role: markers, filename: assets/KR6d0023_005.markers.yaml, hash: 'sha256:5d1e99ea8c5a61e5f09b7f3f824fe97c60293e9db4a83540ef3ed80a0363297b'}
+  - {seq: 6, role: markers, filename: assets/KR6d0023_006.markers.yaml, hash: 'sha256:3e4a26692d9eb8ec027cac6ea39b041f35016329329d0cce749326694e7c5aa1'}
+  - {seq: 7, role: markers, filename: assets/KR6d0023_007.markers.yaml, hash: 'sha256:d3b67c98d12c9c0b53a15777af2a4ba2fa90ca6216c4fff8b173ed00a2f1460b'}
+  - {seq: 8, role: markers, filename: assets/KR6d0023_008.markers.yaml, hash: 'sha256:2275547c2c5207e01d733cf129ad189d40b880fef52fb7b12fdef80123ad3462'}
+  - {seq: 9, role: markers, filename: assets/KR6d0023_009.markers.yaml, hash: 'sha256:c271fc80cf86eb8ec7d9392cdd10e5d50b682e3650c7db225aeec0d641ec8f18'}
+  - {seq: 10, role: markers, filename: assets/KR6d0023_010.markers.yaml, hash: 'sha256:db583606cd1f559df2d6b58646387240b17c71651e02da8388d1f3abddb5afc7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0023_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 15627
+  label: 法華玄論卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0023_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 15172
+  label: 法華玄論卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0023_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 9353
+  label: 法華玄論卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0023_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 11435
+  label: 法華玄論卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0023_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 12737
+  label: 法華玄論卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6d0023_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 14669
+  label: 法華玄論卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0023_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 11942
+  label: 法華玄論卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0023_T_007-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 信解品譬喻義
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0023_T_007-mulu-2
+    span:
+    - body
+    - 4
+    - 4
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6d0023_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 13260
+  label: 法華玄論卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6d0023_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 13741
+  label: 法華玄論卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6d0023_T_009-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 寶塔品密開本迹義
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6d0023_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 11143
+  label: 法華玄論卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6d0023_T_010-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 論分別功德品生數義
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6d0023_T_010-mulu-2
+    span:
+    - body
+    - 9309
+    - 9309
+  label: 二種次第義釋妙莊嚴等品
+  type: mulu
+  level: 1
+hash: sha256:5a590a48128c5e6e64340b9c8c4c9a721d1618ca2e579f4d9c002ef58b1dd594
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
